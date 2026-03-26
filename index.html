@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f6f9;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+td{
+border:1px solid #ddd;
+padding:15px;
+vertical-align:top;
+}
+
+.header{
+background:#b2cff8;
+color:rgb(255, 255, 255);
+font-size:32px;
+text-align:center;
+padding:30px;
+}
+
+.menu{
+background:#d3e4f8;
+color:rgb(184, 179, 119);
+width:200px;
+}
+
+.menu a{
+display:block;
+color:white;
+text-decoration:none;
+padding:10px;
+margin:5px 0;
+background:#3b6aa0;
+border-radius:5px;
+}
+
+.menu a:hover{
+background:#1f3a5f;
+}
+
+.banner{
+background:#e8eef6;
+text-align:center;
+}
+
+.galeria img{
+width:100%;
+border-radius:6px;
+}
+
+.contenido{
+background:white;
+}
+
+.noticias{
+background:#eef3fa;
+}
+
+.publicidad{
+background:#f5f6e0;
+text-align:center;
+}
+
+.video{
+background:#f5f7f5;
+text-align:center;
+}
+
+.footer{
+background:#8fbdfe;
+color:white;
+text-align:center;
+font-size:14px;
+padding:20px;
+}
+
+h2{
+margin-top:0;
+}
+
+</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+    <meta name="description" content="esta es la practica de la estructura basica">
+    <meta name="keywords" content="3c,fisico-matematico">
+    <meta name="author" content="José Julián Vargaz Hernández">
+    <link rel="shortcut icon" href="img/favicon.jpg" type="image/x-icon">
+</head>
+<body>
+   <table border="1" width="100%" height="600">
+
+    <!-- HEADER -->
+    <tr>
+        <td colspan="4" class="header">HEADER</td>
+    </tr>
+
+    <!-- MENU y BANNER -->
+    <tr>
+        <td rowspan="3" class="menu">MENU</td>
+        <td colspan="3" class="banner">BANNER</td>
+    </tr>
+
+    <!-- GALERIA -->
+    <tr>
+        <td colspan="3" class="galeria">GALERIA</td>
+    </tr>
+
+    <!-- PUBLICIDAD -->
+    <tr>
+        <td class="publicidad">PUBLICIDAD</td>
+        <td class="publicidad">PUBLICIDAD</td>
+        <td class="publicidad">PUBLICIDAD</td>
+    </tr>
+
+    <!-- CONTENIDO -->
+    <tr>
+        <td colspan="4" class="contenido">CONTENIDO PRINCIPAL</td>
+    </tr>
+
+    <!-- VIDEO + NOTICIAS -->
+    <tr>
+        <td class="video">VIDEO</td>
+        <td class="noticias">NOTICIA 1</td>
+        <td class="noticias">NOTICIA 2</td>
+        <td class="noticias">NOTICIA 3</td>
+    </tr>
+
+    <!-- NOTICIA 4 -->
+    <tr>
+        <td></td>
+        <td colspan="3" class="noticias">NOTICIA 4</td>
+    </tr>
+
+    <!-- FOOTER -->
+    <tr>
+        <td colspan="4" class="footer">FOOTER</td>
+    </tr>
+
+</table>
+</body>
+</html>
